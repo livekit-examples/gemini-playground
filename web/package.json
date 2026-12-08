@@ -49,11 +49,11 @@
     "cmdk": "^1.1.1",
     "dotenv": "^16.4.7",
     "framer-motion": "^12.23.22",
-    "js-cookie": "^3.0.5",
+    "js-cookie": "^3.0.7",
     "livekit-client": "^2.15.13",
     "livekit-server-sdk": "^2.14.0",
     "lucide-react": "^0.539.0",
-    "next": "15.5.28",
+    "next": "15.5.29",
     "next-themes": "^0.4.6",
     "posthog-js": "^1.188.0",
     "postprocessing": "^6.36.6",
@@ -65,7 +65,7 @@
     "tailwindcss-animate": "^1.0.7",
     "three": "^0.172.0",
     "vaul": "^1.1.2",
-    "zod": "^4.0.17"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
